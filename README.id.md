@@ -8,7 +8,7 @@ Dibuat untuk kreator video Indonesia/SEA: pelafalan bahasa Indonesia VoxCPM2 ter
 
 > Full documentation in English: [README.md](README.md)
 
-## Demo — dengarkan
+## Demo: dengarkan
 
 Narasi asli hasil generate lokal dengan tool ini (bahasa Indonesia, preset
 `dewasa`): **[▶ narration.mp3](examples/storybook/demo/narration.mp3)**
@@ -16,7 +16,7 @@ Narasi asli hasil generate lokal dengan tool ini (bahasa Indonesia, preset
 baris, [manifest](examples/storybook/demo/manifest.json) akurat per frame,
 dan perintah persisnya ada di
 [`examples/storybook/demo`](examples/storybook/demo). Generate-nya jalan di
-VM CPU-only dan memakan 6 menit 15 detik untuk tiga baris — setelah itu
+VM CPU-only dan memakan 6 menit 15 detik untuk tiga baris, setelah itu
 hasilnya ter-cache.
 
 ## Coba cepat (mode mock, tanpa download model)
@@ -51,7 +51,7 @@ import { Narration, Subtitles, narrationMetadata } from "remotion-voxcpm/remotio
 
 Generate asli memakai `voxcpm2-cli` dari [llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni) dan bobot GGUF dari [DennisHuang648/VoxCPM2-GGUF](https://huggingface.co/DennisHuang648/VoxCPM2-GGUF) (~3,4 GB, tidak dibundel di paket ini). Atur `VOXCPM_BIN`, `VOXCPM_BASE_MODEL`, dan `VOXCPM_ACOUSTIC_MODEL`, cek dengan `npx remotion-voxcpm doctor`, lalu jalankan generate tanpa `--mock`.
 
-Catatan jujur soal kecepatan: di CPU, satu kalimat bisa memakan waktu beberapa menit. Karena itu hasil generate di-cache berdasarkan hash konten — ubah satu baris, hanya baris itu yang di-generate ulang.
+Catatan jujur soal kecepatan: di CPU, satu kalimat bisa memakan waktu beberapa menit. Karena itu hasil generate di-cache berdasarkan hash konten, ubah satu baris, hanya baris itu yang di-generate ulang.
 
 ## Preset suara
 
@@ -65,7 +65,7 @@ Suara lain bisa dideskripsikan bebas lewat field `prompt` per baris, atau clonin
 
 ## Contoh
 
-[`examples/storybook`](examples/storybook) — narasi cerita anak tiga baris lengkap dengan config, manifest hasil mock, dan komposisi Remotion minimal.
+[`examples/storybook`](examples/storybook), narasi cerita anak tiga baris lengkap dengan config, manifest hasil mock, dan komposisi Remotion minimal.
 
 ## Kredit & lisensi
 
